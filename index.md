@@ -23,4 +23,4 @@ iCloud) are controlled by your own Apple settings.
 
 **Children:** The app does not knowingly collect data from anyone.
 
-**Contact:** your-support-email@example.com
+**Contact:** sajdahspots@gmail.com
