@@ -12,7 +12,7 @@ your notes, prayer type, dates, photos you attach, and your preferences
 only if you choose to attach a photo.
 
 **Third-party services:** Maps are provided by Apple Maps. To show a city
-and country for a saved spot, the coordinates are sent to Apple's
+and country for a saved spot, the coordinates or text you enter are sent to Apple's
 geocoding service, which is governed by Apple's privacy policy.
 
 **No accounts, ads, analytics, or tracking.**
